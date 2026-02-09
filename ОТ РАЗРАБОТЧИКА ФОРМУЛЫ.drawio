@@ -1,0 +1,135 @@
+<mxfile host="app.diagrams.net" agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:147.0) Gecko/20100101 Firefox/147.0" version="29.3.8">
+  <diagram name="Страница-1" id="Pg2MeY2APQd4qb4TChli">
+    <mxGraphModel dx="4392" dy="2068" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="827" pageHeight="1169" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="AiRITP5H05dZZN46rNGu-2" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="ДЛЯ АДМИНИСТРАТОРА (СОЗДАТЕЛЯ)" vertex="1">
+          <mxGeometry height="30" width="280" x="274" y="30" as="geometry" />
+        </mxCell>
+        <mxCell id="ZEE1dpT03xIKNJhFxWou-1" parent="1" style="ellipse;whiteSpace=wrap;html=1;" value="начало" vertex="1">
+          <mxGeometry height="80" width="120" x="354" y="70" as="geometry" />
+        </mxCell>
+        <mxCell id="ZEE1dpT03xIKNJhFxWou-2" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="запускает приложение" vertex="1">
+          <mxGeometry height="60" width="120" x="354" y="180" as="geometry" />
+        </mxCell>
+        <mxCell id="ZEE1dpT03xIKNJhFxWou-3" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="инициализация" vertex="1">
+          <mxGeometry height="60" width="120" x="354" y="270" as="geometry" />
+        </mxCell>
+        <mxCell id="ZEE1dpT03xIKNJhFxWou-4" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="создание таблиц" vertex="1">
+          <mxGeometry height="60" width="120" x="354" y="350" as="geometry" />
+        </mxCell>
+        <mxCell id="ZEE1dpT03xIKNJhFxWou-5" parent="1" style="rhombus;whiteSpace=wrap;html=1;" value="проверка данных в БД" vertex="1">
+          <mxGeometry height="80" width="130" x="350" y="430" as="geometry" />
+        </mxCell>
+        <mxCell id="ZEE1dpT03xIKNJhFxWou-6" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="пустая" vertex="1">
+          <mxGeometry height="60" width="120" x="490" y="440" as="geometry" />
+        </mxCell>
+        <mxCell id="ZEE1dpT03xIKNJhFxWou-7" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="заполнение тестовыми формулами" vertex="1">
+          <mxGeometry height="60" width="120" x="490" y="520" as="geometry" />
+        </mxCell>
+        <mxCell id="ZEE1dpT03xIKNJhFxWou-8" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="данные есть" vertex="1">
+          <mxGeometry height="60" width="120" x="220" y="440" as="geometry" />
+        </mxCell>
+        <mxCell id="ZEE1dpT03xIKNJhFxWou-9" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="загрузка формул из БД" vertex="1">
+          <mxGeometry height="60" width="120" x="220" y="520" as="geometry" />
+        </mxCell>
+        <mxCell id="ZEE1dpT03xIKNJhFxWou-22" edge="1" parent="1" source="ZEE1dpT03xIKNJhFxWou-10" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" target="ZEE1dpT03xIKNJhFxWou-18">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="ZEE1dpT03xIKNJhFxWou-23" edge="1" parent="1" source="ZEE1dpT03xIKNJhFxWou-10" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" target="ZEE1dpT03xIKNJhFxWou-16" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="ZEE1dpT03xIKNJhFxWou-24" edge="1" parent="1" source="ZEE1dpT03xIKNJhFxWou-10" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0;exitY=0.5;exitDx=0;exitDy=0;">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="50" y="920" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="ZEE1dpT03xIKNJhFxWou-10" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="создание главного окна" vertex="1">
+          <mxGeometry height="60" width="120" x="350" y="600" as="geometry" />
+        </mxCell>
+        <mxCell id="ZEE1dpT03xIKNJhFxWou-11" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="закрытие приложения" vertex="1">
+          <mxGeometry height="60" width="120" x="590" y="90" as="geometry" />
+        </mxCell>
+        <mxCell id="ZEE1dpT03xIKNJhFxWou-12" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="закрытие соединения с БД" vertex="1">
+          <mxGeometry height="60" width="120" x="590" y="170" as="geometry" />
+        </mxCell>
+        <mxCell id="ZEE1dpT03xIKNJhFxWou-13" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="левая панель" vertex="1">
+          <mxGeometry height="60" width="120" x="350" y="680" as="geometry" />
+        </mxCell>
+        <mxCell id="ZEE1dpT03xIKNJhFxWou-14" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="поиск" vertex="1">
+          <mxGeometry height="60" width="120" x="110" y="750" as="geometry" />
+        </mxCell>
+        <mxCell id="ZEE1dpT03xIKNJhFxWou-15" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="список" vertex="1">
+          <mxGeometry height="60" width="120" x="250" y="750" as="geometry" />
+        </mxCell>
+        <mxCell id="ZEE1dpT03xIKNJhFxWou-16" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="кнопки" vertex="1">
+          <mxGeometry height="60" width="120" x="390" y="750" as="geometry" />
+        </mxCell>
+        <mxCell id="ZEE1dpT03xIKNJhFxWou-17" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="категории" vertex="1">
+          <mxGeometry height="60" width="120" x="530" y="750" as="geometry" />
+        </mxCell>
+        <mxCell id="ZEE1dpT03xIKNJhFxWou-21" edge="1" parent="1" source="ZEE1dpT03xIKNJhFxWou-18" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" target="ZEE1dpT03xIKNJhFxWou-20" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="ZEE1dpT03xIKNJhFxWou-18" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="правая панель" vertex="1">
+          <mxGeometry height="60" width="120" x="690" y="680" as="geometry" />
+        </mxCell>
+        <mxCell id="ZEE1dpT03xIKNJhFxWou-19" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="область отображения&amp;nbsp;" vertex="1">
+          <mxGeometry height="60" width="120" x="690" y="760" as="geometry" />
+        </mxCell>
+        <mxCell id="ZEE1dpT03xIKNJhFxWou-20" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="информационная панель" vertex="1">
+          <mxGeometry height="60" width="120" x="690" y="830" as="geometry" />
+        </mxCell>
+        <mxCell id="ZEE1dpT03xIKNJhFxWou-25" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="установка обработчиков событий" vertex="1">
+          <mxGeometry height="60" width="120" x="-10" y="920" as="geometry" />
+        </mxCell>
+        <mxCell id="ZEE1dpT03xIKNJhFxWou-26" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="поиск on_search" vertex="1">
+          <mxGeometry height="60" width="120" x="-500" y="980" as="geometry" />
+        </mxCell>
+        <mxCell id="ZEE1dpT03xIKNJhFxWou-27" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="&lt;div&gt;выбор категории&lt;/div&gt;&lt;div&gt;on_category_select&lt;/div&gt;" vertex="1">
+          <mxGeometry height="60" width="120" x="-360" y="980" as="geometry" />
+        </mxCell>
+        <mxCell id="ZEE1dpT03xIKNJhFxWou-28" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="&lt;div&gt;выбор формулы&lt;/div&gt;&lt;div&gt;on_formula_select&lt;/div&gt;" vertex="1">
+          <mxGeometry height="60" width="120" x="-220" y="980" as="geometry" />
+        </mxCell>
+        <mxCell id="ZEE1dpT03xIKNJhFxWou-29" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="&lt;div&gt;избранное&lt;/div&gt;&lt;div&gt;toggle_favorite&lt;/div&gt;" vertex="1">
+          <mxGeometry height="60" width="120" x="-80" y="980" as="geometry" />
+        </mxCell>
+        <mxCell id="ZEE1dpT03xIKNJhFxWou-30" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="&lt;div&gt;калькулятор&lt;/div&gt;&lt;div&gt;open_calculator&lt;/div&gt;" vertex="1">
+          <mxGeometry height="60" width="120" x="60" y="980" as="geometry" />
+        </mxCell>
+        <mxCell id="ZEE1dpT03xIKNJhFxWou-31" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="&lt;div&gt;добавление формулы&lt;/div&gt;&lt;div&gt;add_formula&lt;/div&gt;" vertex="1">
+          <mxGeometry height="60" width="120" x="200" y="980" as="geometry" />
+        </mxCell>
+        <mxCell id="ZEE1dpT03xIKNJhFxWou-32" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="cоздание окна" vertex="1">
+          <mxGeometry height="60" width="120" x="60" y="1050" as="geometry" />
+        </mxCell>
+        <mxCell id="ZEE1dpT03xIKNJhFxWou-33" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="выбор формулы" vertex="1">
+          <mxGeometry height="60" width="120" x="60" y="1120" as="geometry" />
+        </mxCell>
+        <mxCell id="ZEE1dpT03xIKNJhFxWou-34" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="динамическое создание полей ввода" vertex="1">
+          <mxGeometry height="60" width="120" x="60" y="1190" as="geometry" />
+        </mxCell>
+        <mxCell id="ZEE1dpT03xIKNJhFxWou-35" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="расчет результата" vertex="1">
+          <mxGeometry height="60" width="120" x="60" y="1260" as="geometry" />
+        </mxCell>
+        <mxCell id="ZEE1dpT03xIKNJhFxWou-36" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="создание окна" vertex="1">
+          <mxGeometry height="60" width="120" x="200" y="1050" as="geometry" />
+        </mxCell>
+        <mxCell id="ZEE1dpT03xIKNJhFxWou-37" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="форма ввода данных" vertex="1">
+          <mxGeometry height="60" width="120" x="200" y="1120" as="geometry" />
+        </mxCell>
+        <mxCell id="ZEE1dpT03xIKNJhFxWou-38" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="валидация данных" vertex="1">
+          <mxGeometry height="60" width="120" x="200" y="1190" as="geometry" />
+        </mxCell>
+        <mxCell id="ZEE1dpT03xIKNJhFxWou-39" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="сохранение в БД" vertex="1">
+          <mxGeometry height="60" width="120" x="200" y="1260" as="geometry" />
+        </mxCell>
+        <mxCell id="ZEE1dpT03xIKNJhFxWou-40" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="обновление главного окна" vertex="1">
+          <mxGeometry height="60" width="120" x="200" y="1330" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>
